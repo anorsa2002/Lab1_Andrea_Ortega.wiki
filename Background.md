@@ -21,16 +21,45 @@ The **nociception monitors** are to devices or equipment designed to measure and
 ### CONOX
 
 **CONOX** is a non-invasive monitor that is used in surgery rooms during anaesthesia and sedation procedures. CONOX records the patient’s electrocardiogram. It analyses the data to obtain two indices: 
+
 > 1. **qCON**, which indicates the patient’s consciousness level,
 > 2. **qNOX**, which works as a guide to know the patient’s probability of response to a noxious stimuli
 
 ![CONOX sensor](https://innovaestesia.com/wp-content/uploads/2021/07/conox-5-innovaestesia.png)
-CONOX sensor
+
+**CONOX sensor**
+
 ![CONOX monitor](https://innovaestesia.com/wp-content/uploads/2021/07/conox-1-innovaestesia.jpg)
-CNOX Monitor
+
+**CNOX Monitor**
+***
 
 ### qCO
 
+qcO is a non-invasive cardiac output monitor used in every area of the hospital. The qCO device computes different indices: Heart Rate Variability and electrocardiogram signals. 
+These indices must be interpreted by a doctor, as the company does not establish a clinical state range. 
+
+![qCO monitor](https://www.medica.de/vis-content/event-medcom2022.MEDICA/exh-medcom2022.2709513/MEDICA-2022-Quantium-Medical-S.L.U-Product-medcom2022.2709513-EnEMDbEKTbSLNkN46Kcx4g-image.png)
+
+**qcO Monitor**
+***
+
 ### ANI
 
+Analgesia Nociception Index (ANI) has been proposed for the assessment of acute nociception and pain. The index is based on ECG.
+
+![ANI sensors](https://www.medconmed.ro/wp-content/uploads/2016/02/schema.jpg)
+
+**ANI sensors**
+
+![ANI monitor](https://www.suministrosgaleno.com/assets/img/quirofano/monitor-nocicepcion.jpg)
+
+**ANI monitor**
+
 ### Algiscan
+
+The Algiscan monitor uses pupilometer technology for the measurement of the pupillary dilation reflex  to evaluate the patient’s level of analgesia during a surgery.
+
+![Algiscan monitor](https://www.idmed.fr/wp-content/uploads/2022/07/1B2A3435-scaled.jpg)
+
+**Algiscan monitor**
