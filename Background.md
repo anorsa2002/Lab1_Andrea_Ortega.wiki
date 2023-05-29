@@ -23,8 +23,11 @@ The **nociception monitors** are to devices or equipment designed to measure and
 **CONOX** is a non-invasive monitor that is used in surgery rooms during anaesthesia and sedation procedures. CONOX records the patient’s electrocardiogram. It analyses the data to obtain two indices: 
 > 1. **qCON**, which indicates the patient’s consciousness level,
 > 2. **qNOX**, which works as a guide to know the patient’s probability of response to a noxious stimuli
+
 ![CONOX sensor](https://innovaestesia.com/wp-content/uploads/2021/07/conox-5-innovaestesia.png)
+CONOX sensor
 ![CONOX monitor](https://innovaestesia.com/wp-content/uploads/2021/07/conox-1-innovaestesia.jpg)
+CNOX Monitor
 
 ### qCO
 
